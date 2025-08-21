@@ -1,5 +1,5 @@
 [project]
-name = "mypython"
+name = "mypython1"
 dynamic = ["version"]
 description = "Add your description here"
 readme = "README.md"
@@ -23,7 +23,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.version]
-path = "src/mypython/__init__.py"
+path = "src/mypython1/__init__.py"
 
 [tool.ruff.lint]
 select = ["D", "I"]

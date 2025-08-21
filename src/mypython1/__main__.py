@@ -1,13 +1,13 @@
-"""Main entry point for the mypython package."""
+"""Main entry point for the mypython1 package."""
 
 
 def main() -> str:
     """Return a greeting message.
 
     Returns:
-        str: A greeting message from mypython.
+        str: A greeting message from mypython1.
     """
-    return "Hello from mypython!"
+    return "Hello from mypython1!"
 
 
 if __name__ == "__main__":

@@ -28,7 +28,7 @@ def bump_version(version_type: str) -> NoReturn:
     Args:
         version_type: The type of version bump (major, minor, or patch).
     """
-    init_file = Path("src/mypython/__init__.py")
+    init_file = Path("src/mypython1/__init__.py")
 
     # Read current version
     content = init_file.read_text()
@@ -57,7 +57,7 @@ def bump_version(version_type: str) -> NoReturn:
     init_file.write_text(new_content)
 
     # Git operations
-    run_command("git add src/mypython/__init__.py")
+    run_command("git add src/mypython1/__init__.py")
     run_command(f'git commit -m "release {new_version}: version bump commit"')
     run_command("git push")
     run_command(f"git tag v{new_version}")
